@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ayush Pawar 👋
 
-<!--
-**Ayushpawar09/Ayushpawar09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (2022-2026)
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- SQL
+- Python
+- PostgreSQL
+- Power BI
+- Excel
+- DAX
+
+## Featured Project
+
+### SaaS Customer Retention & Revenue Leakage Analysis
+- 152K+ records
+- 8-table PostgreSQL database
+- 20 advanced SQL queries
+- $2.3M revenue leakage identified
+- 5-page Power BI dashboard
+
+🔗 github.com/Ayushpawar09/saas-customer-retention-analysis
+
+## Contact
+
+📧 pawarayush498@gmail.com
+📍 Pune, India
